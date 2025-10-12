@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/cattle-herd-manager/static/css/main.557a908b.css",
+    "main.js": "/cattle-herd-manager/static/js/main.bdde5369.js",
+    "index.html": "/cattle-herd-manager/index.html",
+    "main.557a908b.css.map": "/cattle-herd-manager/static/css/main.557a908b.css.map",
+    "main.bdde5369.js.map": "/cattle-herd-manager/static/js/main.bdde5369.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.557a908b.css",
+    "static/js/main.bdde5369.js"
+  ]
+}
